@@ -18,11 +18,11 @@ etils==1.12.2
     # via -r build/requirements.in
 execnet==2.1.1
     # via pytest-xdist
-filelock==3.18.0
+filelock==3.20.3
     # via -r build/test-requirements.txt
 flatbuffers==25.2.10
     # via -r build/test-requirements.txt
-fonttools==4.57.0
+fonttools==4.60.2
     # via matplotlib
 fsspec==2025.3.2
     # via etils
@@ -91,7 +91,7 @@ packaging==25.0
     #   build
     #   matplotlib
     #   pytest
-pillow==11.2.1
+pillow==12.2.0
     # via
     #   -r build/test-requirements.txt
     #   matplotlib
@@ -109,7 +109,7 @@ pyparsing==3.2.3
     # via matplotlib
 pyproject-hooks==1.2.0
     # via build
-pytest==8.3.5
+pytest==9.0.3
     # via pytest-xdist
 pytest-xdist==3.6.1
     # via -r build/test-requirements.txt
@@ -133,7 +133,7 @@ typing-extensions==4.13.2
     # via etils
 wheel==0.45.1
     # via -r build/test-requirements.txt
-zipp==3.21.0
+zipp==3.19.1
     # via etils
 zstandard==0.23.0
     # via -r build/nonfreethreading-requirements.txt
